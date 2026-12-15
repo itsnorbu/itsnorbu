@@ -1,8 +1,8 @@
-# Hey There! 👋
+## Hey There! 👋
 
 I'm **Pasang Norbu Sherpa**. My friends call me **Norbu** or **Nor**.
 
-## 🎯 What I'm Working Toward
+### 🎯 What I'm Working Toward
 
 I aspire to become a **quantitative researcher**. Right now, I'm focusing on:
 
@@ -11,7 +11,7 @@ I aspire to become a **quantitative researcher**. Right now, I'm focusing on:
 - 🤖 Machine Learning
 - 🎲 Probability and Statistics
 
-## 🛠️ Tools I Use
+### 🛠️ Tools I Use
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
@@ -21,7 +21,7 @@ I aspire to become a **quantitative researcher**. Right now, I'm focusing on:
 
 While pursuing a quant role, I've learned to use Pandas, NumPy, Matplotlib, and scikit-learn. I haven't mastered these tools yet, but in each of my projects I clearly explain the concepts I used.
 
-## 📫 Get in Touch
+### 📫 Get in Touch
 
 You can reach me at:
 [itsnorbu.pns@gmail.com](mailto:itsnorbu.pns@gmail.com)
